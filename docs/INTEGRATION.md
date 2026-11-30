@@ -28,3 +28,9 @@
 O host ainda deve executar auditorias com dados/sessões de teste.
 
 Antes de publicar ou migrar os hosts, usar npm run compat e confirmar instalação via registry. GitHub Packages pode exigir token de instalação e permissão explícita para repositórios consumidores.
+
+### Menu hierárquico (padrão)
+
+Importar `LopMenuComponent` e usar `<lopui-menu [groups]="groups" [activeId]="page" (selected)="navigate($event)"/>`. Os grupos contêm `id`, `label` e `items` (`id`, `label`, `disabled` opcional). A lista deve ser previamente autorizada pelo host. Menu Aim já está ativo, sem configuração.
+
+Para adaptar um flyout existente, importar `LopMenuAimDirective`, usar `[lopuiMenuAim]="openGroup" (lopuiMenuAimChange)="openGroup = $event"` no contêiner de triggers e painéis; cada botão de grupo deve possuir `data-lop-menu-group` e `aria-controls` referenciando um painel descendente com ID único. O host controla clique, Escape, foco, fechamento e posicionamento. Não usar a diretiva em menus planos ou accordions inline. No LopFlow, substituir o algoritmo e listeners locais após instalação da versão publicada, mantendo a árvore RBAC existente.

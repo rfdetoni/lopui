@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+- Menu hierárquico standalone com Menu Aim padrão, diretiva reutilizável, touch/teclado sem atraso e testes de trajetória.
+
 ## 0.1.0 (fundação)
 - Tokens LopFlow v2, tema escuro opcional.
 - Componentes standalone Angular 21+ (APF partial).

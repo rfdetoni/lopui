@@ -15,3 +15,7 @@ Acessibilidade: teclado, aria, aria-busy, foco e movimento reduzido.
 
 Nenhum componente pode buscar tenant, chave BYOK ou JWT no navegador.
 Validações fiscais, financeiras e clínicas são responsabilidade das APIs.
+
+### Menus e movimento
+
+Menu Aim é obrigatório como comportamento padrão de submenus adjacentes. Não desenhar o triângulo, usar overlays bloqueadores ou atrasos fixos em todo hover. O menu utiliza tokens existentes, alvos de 44px e disclosure inline em touch/telas estreitas. A rotação decorativa da seta respeita reduced motion.

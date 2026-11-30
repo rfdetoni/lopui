@@ -249,6 +249,38 @@
         "danger",
         "info"
       ]
+    },
+    {
+      "name": "Menu",
+      "selector": "lopui-menu",
+      "package": "@rfdetoni/lopui-angular",
+      "source": "packages/angular/src/lib/menu.component.ts",
+      "inputs": [
+        "groups",
+        "label",
+        "activeId"
+      ],
+      "states": [
+        "collapsed",
+        "expanded",
+        "pointer-intent",
+        "keyboard",
+        "touch"
+      ]
+    },
+    {
+      "name": "MenuAim",
+      "selector": "lopuiMenuAim",
+      "package": "@rfdetoni/lopui-angular",
+      "source": "packages/angular/src/lib/menu-aim.directive.ts",
+      "inputs": [
+        "lopuiMenuAim"
+      ],
+      "states": [
+        "pointer-intent",
+        "idle-release",
+        "immediate-switch"
+      ]
     }
   ],
   "templates": [
