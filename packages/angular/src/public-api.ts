@@ -12,3 +12,5 @@ export * from './lib/chat-message.component';
 export * from './lib/kanban-card.component';
 export * from './lib/form-field.component';
 export * from './lib/status-badge.component';
+export * from './lib/menu.component';
+export * from './lib/menu-aim.directive';

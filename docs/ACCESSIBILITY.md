@@ -11,3 +11,5 @@
   com teclado, leitor de tela, mobile e zoom.
 - Não ler dados de API durante testes públicos; staging autenticado
   fica fora da biblioteca.
+
+- Menu hierárquico usa disclosure nativo (botões, aria-expanded/controls, Tab, Enter/Espaço); não aplica role=menu sem implementar seu modelo de teclado. Escape restaura foco. Hover nunca esconde um painel que contém foco. Toque ignora previsão.
